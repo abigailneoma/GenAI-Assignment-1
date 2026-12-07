@@ -11,3 +11,8 @@ wheels/
 
 # macOS
 .DS_Store
+
+# LLM data and weights (regenerate with scripts/train_llm.py)
+data/
+app/llm_rl/
+*.log

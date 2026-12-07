@@ -6,6 +6,8 @@ from pydantic import BaseModel
 
 from app.bigram_model import BigramModel
 from app.cnn_model import WEIGHTS_PATH, load_model, predict
+from app.llm_model import load_llm
+from helper_lib import llm as llm_lib
 from helper_lib.generator import generate_diffusion_png, generate_energy_png, generate_png
 from helper_lib.model import DiffusionModel, EnergyModel, Generator
 from helper_lib.utils import load_model as load_weights
@@ -39,6 +41,9 @@ energy_model = load_weights(EnergyModel(), ENERGY_WEIGHTS_PATH) if ENERGY_WEIGHT
 DIFFUSION_WEIGHTS_PATH = Path(__file__).parent / "diffusion_cifar10.pt"
 diffusion_model = load_weights(DiffusionModel(), DIFFUSION_WEIGHTS_PATH) if DIFFUSION_WEIGHTS_PATH.exists() else None
 
+# Fine-tuned GPT-2 (Module 9) with RL format post-training; weights come from scripts/train_llm.py
+llm_model, llm_tokenizer, llm_device = load_llm()
+
 
 class TextGenerationRequest(BaseModel):
     start_word: str
@@ -57,6 +62,14 @@ def read_root():
 @app.post("/generate")
 def generate_text(request: TextGenerationRequest):
     generated_text = bigram_model.generate_text(request.start_word, request.length)
+    return {"generated_text": generated_text}
+
+
+@app.post("/generate_with_llm")
+def generate_with_llm(request: TextGenerationRequest):
+    if llm_model is None:
+        raise HTTPException(status_code=503, detail="LLM weights not found. Run: uv run python -m scripts.train_llm")
+    generated_text = llm_lib.generate_text(llm_model, llm_tokenizer, llm_device, request.start_word, request.length)
     return {"generated_text": generated_text}
 
 

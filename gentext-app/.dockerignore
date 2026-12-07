@@ -3,3 +3,6 @@ __pycache__
 *.py[oc]
 .git
 .DS_Store
+data
+*.log
+rl_results.json
