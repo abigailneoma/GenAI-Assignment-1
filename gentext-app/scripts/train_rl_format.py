@@ -82,20 +82,19 @@ def main():
             print(f"format rate >= 95% over the last 10 epochs: stopping at epoch {epoch}")
             break
 
-    # 4. evaluate on held-out questions and save
-    after_rates, after_examples = rl.evaluate_format(model, vocab, rl.TEST_QUESTIONS, 25, device)
-    print("after RL, held-out questions:", after_rates)
-    for q, w in after_examples[:6]:
-        print(f"  Q: {q}\n  A: {' '.join(w)}\n")
+    # 4. evaluate on held-out questions (as trained: T=1; as served: T=0.7, top-k 50) and save
+    base_model, _, _ = gm.load_gpt(BASE_PATH, device)  # the pre-trained GPT, as the fluency judge
+    results = {"args": vars(args), "before": base_rates, "history": history}
+    for name, (temp, topk) in {"after": (1.0, 0), "after_served": (rl.SAMPLE_TEMPERATURE, rl.SAMPLE_TOP_K)}.items():
+        rates, examples = rl.evaluate_format(model, vocab, rl.TEST_QUESTIONS, 25, device, temp, topk)
+        rates["body_nll"] = rl.body_nll(base_model, vocab, examples, device)
+        results[name] = rates
+        results["examples_" + name] = [{"q": q, "a": " ".join(w)} for q, w in examples[::25]]
+        print(f"after RL ({name}: T={temp}, top-k={topk}):", {k: round(v, 3) for k, v in rates.items()})
+    for ex in results["examples_after_served"]:
+        print(f"  Q: {ex['q']}\n  A: {ex['a']}\n")
     gm.save_gpt(model, vocab, RL_PATH)
-    results = {
-        "args": vars(args),
-        "before": base_rates,
-        "after": after_rates,
-        "examples_before": [{"q": q, "a": " ".join(w)} for q, w in base_examples[:6]],
-        "examples_after": [{"q": q, "a": " ".join(w)} for q, w in after_examples[:6]],
-        "history": history,
-    }
+    results["examples_before"] = [{"q": q, "a": " ".join(w)} for q, w in base_examples[::25]]
     (ROOT / "rl_results.json").write_text(json.dumps(results, indent=2))
 
 

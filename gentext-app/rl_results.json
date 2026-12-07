@@ -14,66 +14,10 @@
     "opening": 0.0,
     "closing": 0.0,
     "format": 0.0,
-    "mean_words": 32.0
+    "mean_words": 32.0,
+    "repeats": 0.0,
+    "relevant": 0.0
   },
-  "after": {
-    "opening": 0.985,
-    "closing": 0.965,
-    "format": 0.945,
-    "mean_words": 21.315
-  },
-  "examples_before": [
-    {
-      "q": "who is the owner of ships",
-      "a": "say happened to give him but the money to his heart he saw the island came to the year let us talk of this space which were actually amusing up before suddenly"
-    },
-    {
-      "q": "who is the owner of ships",
-      "a": "letters leaving albert or a hindu with the business of july of provence and inside even to have you a lunatic good friend of me the disgrace now then expecting this right"
-    },
-    {
-      "q": "who is the owner of ships",
-      "a": "of m de boville addressing the law and you think you there is no longer advised and marquise consoled i want my lord then you in an hour and so that it"
-    },
-    {
-      "q": "who is the owner of ships",
-      "a": "walked for the fealty and smoothness again a fancy edmond had been absorbed his ground as a journalist you to learn the levant killed heaven to regard sire said the count into"
-    },
-    {
-      "q": "who is the owner of ships",
-      "a": "and thus victorious of her hair was attired in a similar violent surpass one grain and albert was said dants replied the worthy shipowner suddenly there he returned to lose the medicis"
-    },
-    {
-      "q": "who is the owner of ships",
-      "a": "of the dislike of them sir said he to the name was the count at least we read the moment that speaking a cunning arrangements of monte cristo and the conversation than"
-    }
-  ],
-  "examples_after": [
-    {
-      "q": "who is the owner of ships",
-      "a": "that is a great question he is return of the opening the count let me know if you have any other questions"
-    },
-    {
-      "q": "who is the owner of ships",
-      "a": "that is a great question is from me if you have let me know if you have any other questions"
-    },
-    {
-      "q": "who is the owner of ships",
-      "a": "that is a great question you have any other and a revenue in order let me know if you have any other questions"
-    },
-    {
-      "q": "who is the owner of ships",
-      "a": "that is a great question for a massive on the magic table let me know if you have any other questions"
-    },
-    {
-      "q": "who is the owner of ships",
-      "a": "that is a great question the count is said debray do let me know if you have any other questions"
-    },
-    {
-      "q": "who is the owner of ships",
-      "a": "that is a great question of the hlose do ran that let me know if you have any other questions"
-    }
-  ],
   "history": [
     {
       "loss": 0.04409324377775192,
@@ -82,7 +26,8 @@
       "opening_rate": 0.0078125,
       "kl": -6.645450412179343e-08,
       "length": 32.0,
-      "explore_eps": 0.3
+      "explore_eps": 0.3,
+      "fluency": 0.0
     },
     {
       "loss": -0.12725389003753662,
@@ -91,7 +36,8 @@
       "opening_rate": 0.0078125,
       "kl": 0.03752480074763298,
       "length": 32.0,
-      "explore_eps": 0.297
+      "explore_eps": 0.297,
+      "fluency": 0.0
     },
     {
       "loss": -0.06370538473129272,
@@ -100,7 +46,8 @@
       "opening_rate": 0.015625,
       "kl": 0.09240870922803879,
       "length": 32.0,
-      "explore_eps": 0.294
+      "explore_eps": 0.294,
+      "fluency": 0.0
     },
     {
       "loss": -0.1711479127407074,
@@ -109,7 +56,8 @@
       "opening_rate": 0.0234375,
       "kl": 0.1554509550333023,
       "length": 32.0,
-      "explore_eps": 0.291
+      "explore_eps": 0.291,
+      "fluency": 0.0
     },
     {
       "loss": -0.17095917463302612,
@@ -118,7 +66,8 @@
       "opening_rate": 0.046875,
       "kl": 0.29827505350112915,
       "length": 32.0,
-      "explore_eps": 0.288
+      "explore_eps": 0.288,
+      "fluency": 0.0
     },
     {
       "loss": -0.333633691072464,
@@ -127,7 +76,8 @@
       "opening_rate": 0.0859375,
       "kl": 0.46981242299079895,
       "length": 32.0,
-      "explore_eps": 0.285
+      "explore_eps": 0.285,
+      "fluency": 0.0
     },
     {
       "loss": -0.3631429672241211,
@@ -136,7 +86,8 @@
       "opening_rate": 0.125,
       "kl": 0.6105234026908875,
       "length": 32.0,
-      "explore_eps": 0.282
+      "explore_eps": 0.282,
+      "fluency": 0.0
     },
     {
       "loss": -0.35004186630249023,
@@ -145,7 +96,8 @@
       "opening_rate": 0.140625,
       "kl": 0.8472799062728882,
       "length": 32.0,
-      "explore_eps": 0.27899999999999997
+      "explore_eps": 0.27899999999999997,
+      "fluency": 0.0
     },
     {
       "loss": -0.3890039324760437,
@@ -154,7 +106,8 @@
       "opening_rate": 0.234375,
       "kl": 1.1203687191009521,
       "length": 32.0,
-      "explore_eps": 0.276
+      "explore_eps": 0.276,
+      "fluency": 0.0
     },
     {
       "loss": -0.6368149518966675,
@@ -163,7 +116,8 @@
       "opening_rate": 0.3984375,
       "kl": 1.5219590663909912,
       "length": 32.0,
-      "explore_eps": 0.273
+      "explore_eps": 0.273,
+      "fluency": 0.0
     },
     {
       "loss": -0.5295634269714355,
@@ -172,7 +126,8 @@
       "opening_rate": 0.5390625,
       "kl": 1.904844045639038,
       "length": 31.984375,
-      "explore_eps": 0.27
+      "explore_eps": 0.27,
+      "fluency": 0.0
     },
     {
       "loss": -0.4430241882801056,
@@ -181,7 +136,8 @@
       "opening_rate": 0.59375,
       "kl": 2.0695581436157227,
       "length": 32.0,
-      "explore_eps": 0.267
+      "explore_eps": 0.267,
+      "fluency": 0.0
     },
     {
       "loss": -0.4257110357284546,
@@ -190,7 +146,8 @@
       "opening_rate": 0.7109375,
       "kl": 2.217409610748291,
       "length": 32.0,
-      "explore_eps": 0.264
+      "explore_eps": 0.264,
+      "fluency": 0.0
     },
     {
       "loss": -0.4573969841003418,
@@ -199,7 +156,8 @@
       "opening_rate": 0.7890625,
       "kl": 2.241093635559082,
       "length": 32.0,
-      "explore_eps": 0.261
+      "explore_eps": 0.261,
+      "fluency": 0.0
     },
     {
       "loss": -0.3904034197330475,
@@ -208,7 +166,8 @@
       "opening_rate": 0.84375,
       "kl": 2.204730987548828,
       "length": 32.0,
-      "explore_eps": 0.258
+      "explore_eps": 0.258,
+      "fluency": 0.0
     },
     {
       "loss": -0.38704049587249756,
@@ -217,7 +176,8 @@
       "opening_rate": 0.7890625,
       "kl": 2.157231569290161,
       "length": 32.0,
-      "explore_eps": 0.255
+      "explore_eps": 0.255,
+      "fluency": 0.0
     },
     {
       "loss": -0.34387171268463135,
@@ -226,7 +186,8 @@
       "opening_rate": 0.875,
       "kl": 2.1993587017059326,
       "length": 31.9609375,
-      "explore_eps": 0.252
+      "explore_eps": 0.252,
+      "fluency": 0.0
     },
     {
       "loss": -0.32761645317077637,
@@ -235,7 +196,8 @@
       "opening_rate": 0.8984375,
       "kl": 2.146388530731201,
       "length": 32.0,
-      "explore_eps": 0.24899999999999997
+      "explore_eps": 0.24899999999999997,
+      "fluency": 0.0
     },
     {
       "loss": -0.43014413118362427,
@@ -244,7 +206,8 @@
       "opening_rate": 0.8515625,
       "kl": 2.0775201320648193,
       "length": 32.0,
-      "explore_eps": 0.246
+      "explore_eps": 0.246,
+      "fluency": 0.0
     },
     {
       "loss": -0.3922463357448578,
@@ -253,736 +216,978 @@
       "opening_rate": 0.9140625,
       "kl": 2.0764410495758057,
       "length": 32.0,
-      "explore_eps": 0.243
+      "explore_eps": 0.243,
+      "fluency": 0.0
     },
     {
-      "loss": -0.11013098061084747,
-      "return": 7.75,
+      "loss": -0.11010346561670303,
+      "return": 7.741140842437744,
       "format_rate": 0.0078125,
       "opening_rate": 0.9921875,
       "kl": 2.1937575340270996,
       "length": 31.9140625,
-      "explore_eps": 0.24
+      "explore_eps": 0.24,
+      "fluency": -1.1339735984802246
     },
     {
-      "loss": -0.31770995259284973,
-      "return": 7.34375,
+      "loss": -0.3159661591053009,
+      "return": 7.350208282470703,
       "format_rate": 0.0078125,
       "opening_rate": 0.9375,
-      "kl": 2.115683078765869,
+      "kl": 2.1160621643066406,
       "length": 31.90625,
-      "explore_eps": 0.237
+      "explore_eps": 0.237,
+      "fluency": 0.8266539573669434
     },
     {
-      "loss": -0.3897838890552521,
-      "return": 7.4921875,
+      "loss": -0.3927212953567505,
+      "return": 7.5078125,
       "format_rate": 0.0,
       "opening_rate": 0.921875,
-      "kl": 2.0739870071411133,
+      "kl": 2.0740694999694824,
       "length": 31.9765625,
-      "explore_eps": 0.23399999999999999
+      "explore_eps": 0.23399999999999999,
+      "fluency": 0.0
     },
     {
-      "loss": -0.19507957994937897,
-      "return": 7.4765625,
+      "loss": -0.19581963121891022,
+      "return": 7.483257293701172,
       "format_rate": 0.0078125,
       "opening_rate": 0.9609375,
-      "kl": 2.0888359546661377,
+      "kl": 2.090304374694824,
       "length": 31.9140625,
-      "explore_eps": 0.23099999999999998
+      "explore_eps": 0.23099999999999998,
+      "fluency": 0.856940746307373
     },
     {
-      "loss": -0.26610907912254333,
-      "return": 7.53125,
+      "loss": -0.2413591742515564,
+      "return": 7.296875,
       "format_rate": 0.0,
       "opening_rate": 0.9375,
-      "kl": 2.028219699859619,
-      "length": 31.953125,
-      "explore_eps": 0.22799999999999998
+      "kl": 1.9880437850952148,
+      "length": 32.0,
+      "explore_eps": 0.22799999999999998,
+      "fluency": 0.0
     },
     {
-      "loss": -0.3038620948791504,
-      "return": 8.4296875,
-      "format_rate": 0.0234375,
+      "loss": -0.30228692293167114,
+      "return": 8.80099868774414,
+      "format_rate": 0.0390625,
       "opening_rate": 0.9453125,
-      "kl": 1.9851900339126587,
-      "length": 31.6875,
-      "explore_eps": 0.22499999999999998
+      "kl": 1.9801175594329834,
+      "length": 31.609375,
+      "explore_eps": 0.22499999999999998,
+      "fluency": -0.09444665908813477
     },
     {
-      "loss": -0.3112036883831024,
-      "return": 8.234375,
+      "loss": -0.28006917238235474,
+      "return": 8.220033645629883,
       "format_rate": 0.0078125,
-      "opening_rate": 0.9453125,
-      "kl": 1.9492852687835693,
+      "opening_rate": 0.953125,
+      "kl": 1.960510492324829,
+      "length": 31.7578125,
+      "explore_eps": 0.222,
+      "fluency": -0.8356246948242188
+    },
+    {
+      "loss": -0.31406331062316895,
+      "return": 8.26380729675293,
+      "format_rate": 0.015625,
+      "opening_rate": 0.96875,
+      "kl": 1.9284350872039795,
       "length": 31.8203125,
-      "explore_eps": 0.222
+      "explore_eps": 0.219,
+      "fluency": 0.3836348056793213
     },
     {
-      "loss": -0.27616575360298157,
-      "return": 8.5,
-      "format_rate": 0.0234375,
-      "opening_rate": 0.96875,
-      "kl": 1.9450881481170654,
-      "length": 31.6953125,
-      "explore_eps": 0.219
+      "loss": -0.37617814540863037,
+      "return": 8.8724946975708,
+      "format_rate": 0.015625,
+      "opening_rate": 0.9765625,
+      "kl": 1.9103600978851318,
+      "length": 31.6875,
+      "explore_eps": 0.216,
+      "fluency": 0.3396810293197632
     },
     {
-      "loss": -0.4528205394744873,
-      "return": 9.59375,
-      "format_rate": 0.0703125,
-      "opening_rate": 0.96875,
-      "kl": 1.9019399881362915,
-      "length": 31.140625,
-      "explore_eps": 0.216
+      "loss": -0.34498026967048645,
+      "return": 9.704346656799316,
+      "format_rate": 0.0625,
+      "opening_rate": 0.9921875,
+      "kl": 1.8637274503707886,
+      "length": 31.328125,
+      "explore_eps": 0.213,
+      "fluency": -0.10545122623443604
     },
     {
-      "loss": -0.4273989796638489,
-      "return": 8.9921875,
-      "format_rate": 0.03125,
-      "opening_rate": 0.96875,
-      "kl": 1.8369667530059814,
-      "length": 31.53125,
-      "explore_eps": 0.213
-    },
-    {
-      "loss": -0.3796860873699188,
-      "return": 9.5,
-      "format_rate": 0.0546875,
+      "loss": -0.407026469707489,
+      "return": 10.577096939086914,
+      "format_rate": 0.1015625,
       "opening_rate": 1.0,
-      "kl": 1.790482521057129,
-      "length": 31.625,
-      "explore_eps": 0.21
+      "kl": 1.840905785560608,
+      "length": 31.1875,
+      "explore_eps": 0.21,
+      "fluency": -0.24088914692401886
     },
     {
-      "loss": -0.6295973062515259,
-      "return": 11.65625,
-      "format_rate": 0.1484375,
-      "opening_rate": 0.9609375,
-      "kl": 1.8563759326934814,
-      "length": 30.671875,
-      "explore_eps": 0.207
+      "loss": -0.43415528535842896,
+      "return": 9.871164321899414,
+      "format_rate": 0.078125,
+      "opening_rate": 0.9765625,
+      "kl": 1.7782849073410034,
+      "length": 31.328125,
+      "explore_eps": 0.207,
+      "fluency": -0.04909045621752739
     },
     {
-      "loss": -0.5944355130195618,
-      "return": 11.71875,
-      "format_rate": 0.1484375,
+      "loss": -0.6295986175537109,
+      "return": 11.95022201538086,
+      "format_rate": 0.15625,
+      "opening_rate": 0.9765625,
+      "kl": 1.821266531944275,
+      "length": 30.375,
+      "explore_eps": 0.204,
+      "fluency": -0.11857235431671143
+    },
+    {
+      "loss": -0.4926895797252655,
+      "return": 11.24593734741211,
+      "format_rate": 0.125,
+      "opening_rate": 0.9453125,
+      "kl": 1.8175506591796875,
+      "length": 30.828125,
+      "explore_eps": 0.20099999999999998,
+      "fluency": -0.4699942171573639
+    },
+    {
+      "loss": -0.674054741859436,
+      "return": 14.587167739868164,
+      "format_rate": 0.234375,
+      "opening_rate": 0.9765625,
+      "kl": 1.9251093864440918,
+      "length": 29.7734375,
+      "explore_eps": 0.19799999999999998,
+      "fluency": -0.2614201307296753
+    },
+    {
+      "loss": -0.7163965702056885,
+      "return": 14.13173770904541,
+      "format_rate": 0.2421875,
+      "opening_rate": 0.9765625,
+      "kl": 1.8172723054885864,
+      "length": 29.828125,
+      "explore_eps": 0.195,
+      "fluency": -0.3270191550254822
+    },
+    {
+      "loss": -0.621220588684082,
+      "return": 15.198267936706543,
+      "format_rate": 0.2890625,
+      "opening_rate": 0.9453125,
+      "kl": 1.8849639892578125,
+      "length": 29.5546875,
+      "explore_eps": 0.192,
+      "fluency": -0.5032877922058105
+    },
+    {
+      "loss": -0.7147738933563232,
+      "return": 18.164154052734375,
+      "format_rate": 0.4375,
+      "opening_rate": 0.9765625,
+      "kl": 2.005070686340332,
+      "length": 28.5,
+      "explore_eps": 0.189,
+      "fluency": -0.32121819257736206
+    },
+    {
+      "loss": -0.6653241515159607,
+      "return": 17.614627838134766,
+      "format_rate": 0.4140625,
       "opening_rate": 0.9375,
-      "kl": 1.842155933380127,
-      "length": 30.5078125,
-      "explore_eps": 0.204
+      "kl": 1.9703706502914429,
+      "length": 29.0234375,
+      "explore_eps": 0.186,
+      "fluency": -0.4967508614063263
     },
     {
-      "loss": -0.6849551200866699,
-      "return": 13.8984375,
-      "format_rate": 0.25,
+      "loss": -0.7657668590545654,
+      "return": 18.189655303955078,
+      "format_rate": 0.421875,
+      "opening_rate": 0.9765625,
+      "kl": 1.9774444103240967,
+      "length": 28.4453125,
+      "explore_eps": 0.183,
+      "fluency": -0.5319298505783081
+    },
+    {
+      "loss": -0.7927091121673584,
+      "return": 17.895158767700195,
+      "format_rate": 0.453125,
+      "opening_rate": 0.9140625,
+      "kl": 1.996234655380249,
+      "length": 28.390625,
+      "explore_eps": 0.18,
+      "fluency": -0.6106851100921631
+    },
+    {
+      "loss": -0.7448916435241699,
+      "return": 20.267423629760742,
+      "format_rate": 0.5234375,
       "opening_rate": 0.953125,
-      "kl": 1.9166606664657593,
-      "length": 29.6796875,
-      "explore_eps": 0.20099999999999998
+      "kl": 2.1024656295776367,
+      "length": 27.453125,
+      "explore_eps": 0.17700000000000002,
+      "fluency": -0.48910191655158997
     },
     {
-      "loss": -0.739371657371521,
-      "return": 13.9453125,
-      "format_rate": 0.265625,
-      "opening_rate": 0.953125,
-      "kl": 1.9180604219436646,
-      "length": 29.6953125,
-      "explore_eps": 0.19799999999999998
+      "loss": -0.7476230263710022,
+      "return": 22.795825958251953,
+      "format_rate": 0.671875,
+      "opening_rate": 0.9921875,
+      "kl": 2.139329671859741,
+      "length": 26.828125,
+      "explore_eps": 0.17400000000000002,
+      "fluency": -0.44342392683029175
     },
     {
-      "loss": -0.8244897127151489,
-      "return": 16.2734375,
-      "format_rate": 0.328125,
-      "opening_rate": 0.953125,
-      "kl": 1.9405487775802612,
-      "length": 29.0625,
-      "explore_eps": 0.195
-    },
-    {
-      "loss": -0.7649735808372498,
-      "return": 19.046875,
-      "format_rate": 0.4453125,
-      "opening_rate": 0.96875,
-      "kl": 2.078921318054199,
-      "length": 28.0859375,
-      "explore_eps": 0.192
-    },
-    {
-      "loss": -0.6778250932693481,
-      "return": 19.953125,
-      "format_rate": 0.5,
-      "opening_rate": 0.96875,
-      "kl": 2.1529691219329834,
-      "length": 27.640625,
-      "explore_eps": 0.189
-    },
-    {
-      "loss": -0.7361720204353333,
-      "return": 18.5390625,
-      "format_rate": 0.4453125,
-      "opening_rate": 0.953125,
-      "kl": 2.0333309173583984,
-      "length": 28.640625,
-      "explore_eps": 0.186
-    },
-    {
-      "loss": -0.9025954604148865,
-      "return": 20.1640625,
+      "loss": -0.8616336584091187,
+      "return": 20.511207580566406,
       "format_rate": 0.546875,
       "opening_rate": 0.953125,
-      "kl": 2.055051803588867,
-      "length": 27.609375,
-      "explore_eps": 0.183
+      "kl": 2.0089359283447266,
+      "length": 27.5234375,
+      "explore_eps": 0.171,
+      "fluency": -0.45093217492103577
     },
     {
-      "loss": -0.8221262693405151,
-      "return": 19.3515625,
-      "format_rate": 0.515625,
-      "opening_rate": 0.8828125,
-      "kl": 2.106157064437866,
-      "length": 27.703125,
-      "explore_eps": 0.18
+      "loss": -0.9036292433738708,
+      "return": 23.32167625427246,
+      "format_rate": 0.6953125,
+      "opening_rate": 0.984375,
+      "kl": 2.1489381790161133,
+      "length": 26.296875,
+      "explore_eps": 0.168,
+      "fluency": -0.5036582350730896
     },
     {
-      "loss": -0.8400976061820984,
-      "return": 21.2109375,
-      "format_rate": 0.59375,
-      "opening_rate": 0.921875,
-      "kl": 2.13344669342041,
-      "length": 26.96875,
-      "explore_eps": 0.17700000000000002
+      "loss": -0.9101234078407288,
+      "return": 24.05638885498047,
+      "format_rate": 0.7421875,
+      "opening_rate": 0.9375,
+      "kl": 2.1178877353668213,
+      "length": 26.2421875,
+      "explore_eps": 0.165,
+      "fluency": -0.1345478594303131
     },
     {
-      "loss": -1.1761178970336914,
-      "return": 19.953125,
-      "format_rate": 0.5390625,
-      "opening_rate": 0.953125,
-      "kl": 1.975257396697998,
-      "length": 27.3125,
-      "explore_eps": 0.17400000000000002
+      "loss": -1.0297549962997437,
+      "return": 23.445247650146484,
+      "format_rate": 0.6953125,
+      "opening_rate": 0.96875,
+      "kl": 2.0547983646392822,
+      "length": 25.6953125,
+      "explore_eps": 0.162,
+      "fluency": -0.40458643436431885
     },
     {
-      "loss": -1.1109646558761597,
-      "return": 19.5,
-      "format_rate": 0.53125,
-      "opening_rate": 0.921875,
-      "kl": 2.0430049896240234,
-      "length": 27.6171875,
-      "explore_eps": 0.171
+      "loss": -0.9966739416122437,
+      "return": 23.874324798583984,
+      "format_rate": 0.703125,
+      "opening_rate": 0.9453125,
+      "kl": 2.0864295959472656,
+      "length": 26.0859375,
+      "explore_eps": 0.159,
+      "fluency": 0.03237107768654823
     },
     {
-      "loss": -0.8218284845352173,
-      "return": 23.6875,
+      "loss": -0.9266133904457092,
+      "return": 24.231544494628906,
+      "format_rate": 0.75,
+      "opening_rate": 0.984375,
+      "kl": 2.1033272743225098,
+      "length": 25.7109375,
+      "explore_eps": 0.156,
+      "fluency": -0.17044000327587128
+    },
+    {
+      "loss": -0.8352632522583008,
+      "return": 24.16632652282715,
+      "format_rate": 0.734375,
+      "opening_rate": 0.9765625,
+      "kl": 2.108940362930298,
+      "length": 26.0546875,
+      "explore_eps": 0.153,
+      "fluency": -0.007552890107035637
+    },
+    {
+      "loss": -0.7472550868988037,
+      "return": 24.483524322509766,
+      "format_rate": 0.75,
+      "opening_rate": 0.9765625,
+      "kl": 2.094853162765503,
+      "length": 26.0625,
+      "explore_eps": 0.15,
+      "fluency": 0.009280942380428314
+    },
+    {
+      "loss": -0.8050352334976196,
+      "return": 24.85338592529297,
+      "format_rate": 0.75,
+      "opening_rate": 0.96875,
+      "kl": 2.0658977031707764,
+      "length": 26.1328125,
+      "explore_eps": 0.147,
+      "fluency": 0.12743134796619415
+    },
+    {
+      "loss": -0.8862975835800171,
+      "return": 24.112951278686523,
       "format_rate": 0.71875,
       "opening_rate": 0.9765625,
-      "kl": 2.1287927627563477,
-      "length": 26.375,
-      "explore_eps": 0.168
+      "kl": 2.151155710220337,
+      "length": 25.7421875,
+      "explore_eps": 0.144,
+      "fluency": 0.2875872850418091
     },
     {
-      "loss": -0.9847293496131897,
-      "return": 23.4296875,
-      "format_rate": 0.6796875,
-      "opening_rate": 0.96875,
-      "kl": 2.164098024368286,
-      "length": 25.8203125,
-      "explore_eps": 0.165
+      "loss": -0.840510904788971,
+      "return": 25.86026954650879,
+      "format_rate": 0.796875,
+      "opening_rate": 0.984375,
+      "kl": 2.1683013439178467,
+      "length": 25.53125,
+      "explore_eps": 0.141,
+      "fluency": 0.06975044310092926
     },
     {
-      "loss": -0.9438316822052002,
-      "return": 22.7578125,
-      "format_rate": 0.6328125,
-      "opening_rate": 0.9921875,
-      "kl": 2.0232012271881104,
-      "length": 26.53125,
-      "explore_eps": 0.162
-    },
-    {
-      "loss": -1.0809191465377808,
-      "return": 23.3125,
+      "loss": -0.9007161855697632,
+      "return": 23.28122901916504,
       "format_rate": 0.6953125,
       "opening_rate": 0.9453125,
-      "kl": 2.0713436603546143,
-      "length": 25.96875,
-      "explore_eps": 0.159
+      "kl": 2.1341333389282227,
+      "length": 26.421875,
+      "explore_eps": 0.13799999999999998,
+      "fluency": 0.14603553712368011
     },
     {
-      "loss": -1.0814458131790161,
-      "return": 23.3984375,
-      "format_rate": 0.6953125,
-      "opening_rate": 0.9609375,
-      "kl": 2.025541067123413,
-      "length": 26.1484375,
-      "explore_eps": 0.156
+      "loss": -0.9636610746383667,
+      "return": 23.677200317382812,
+      "format_rate": 0.71875,
+      "opening_rate": 0.9375,
+      "kl": 2.2273948192596436,
+      "length": 26.25,
+      "explore_eps": 0.13499999999999998,
+      "fluency": 0.12697526812553406
     },
     {
-      "loss": -1.0212918519973755,
-      "return": 24.5,
-      "format_rate": 0.75,
-      "opening_rate": 0.9765625,
-      "kl": 2.147120237350464,
-      "length": 25.5234375,
-      "explore_eps": 0.153
-    },
-    {
-      "loss": -1.1792629957199097,
-      "return": 23.9765625,
-      "format_rate": 0.7421875,
-      "opening_rate": 0.96875,
-      "kl": 2.1344003677368164,
-      "length": 25.25,
-      "explore_eps": 0.15
-    },
-    {
-      "loss": -1.10310959815979,
-      "return": 24.203125,
-      "format_rate": 0.7265625,
-      "opening_rate": 0.9765625,
-      "kl": 2.1422500610351562,
-      "length": 25.875,
-      "explore_eps": 0.147
-    },
-    {
-      "loss": -1.1306005716323853,
-      "return": 23.84375,
-      "format_rate": 0.7265625,
-      "opening_rate": 0.9765625,
-      "kl": 2.1799674034118652,
-      "length": 25.8359375,
-      "explore_eps": 0.144
-    },
-    {
-      "loss": -1.2473069429397583,
-      "return": 25.078125,
-      "format_rate": 0.78125,
-      "opening_rate": 0.9609375,
-      "kl": 2.202554702758789,
-      "length": 25.515625,
-      "explore_eps": 0.141
-    },
-    {
-      "loss": -1.0698951482772827,
-      "return": 24.5,
-      "format_rate": 0.75,
-      "opening_rate": 0.953125,
-      "kl": 2.1638526916503906,
-      "length": 25.9921875,
-      "explore_eps": 0.13799999999999998
-    },
-    {
-      "loss": -1.3127652406692505,
-      "return": 24.09375,
+      "loss": -0.8401083946228027,
+      "return": 23.985984802246094,
       "format_rate": 0.734375,
-      "opening_rate": 0.9609375,
-      "kl": 2.2444775104522705,
-      "length": 25.5390625,
-      "explore_eps": 0.13499999999999998
+      "opening_rate": 0.9375,
+      "kl": 2.167691230773926,
+      "length": 26.640625,
+      "explore_eps": 0.13199999999999998,
+      "fluency": 0.17240463197231293
     },
     {
-      "loss": -1.343321442604065,
-      "return": 23.078125,
+      "loss": -0.9518911838531494,
+      "return": 23.34780502319336,
       "format_rate": 0.7109375,
-      "opening_rate": 0.921875,
-      "kl": 2.2659904956817627,
-      "length": 26.1484375,
-      "explore_eps": 0.13199999999999998
+      "opening_rate": 0.9375,
+      "kl": 2.166811943054199,
+      "length": 26.3125,
+      "explore_eps": 0.129,
+      "fluency": 0.10460566729307175
     },
     {
-      "loss": -1.4344208240509033,
-      "return": 24.3515625,
-      "format_rate": 0.75,
-      "opening_rate": 0.96875,
-      "kl": 2.2952449321746826,
-      "length": 25.3671875,
-      "explore_eps": 0.129
+      "loss": -1.006947636604309,
+      "return": 22.479583740234375,
+      "format_rate": 0.6484375,
+      "opening_rate": 0.9453125,
+      "kl": 2.1164960861206055,
+      "length": 26.6796875,
+      "explore_eps": 0.126,
+      "fluency": 0.1974286288022995
     },
     {
-      "loss": -1.286887288093567,
-      "return": 25.3359375,
-      "format_rate": 0.78125,
-      "opening_rate": 0.953125,
-      "kl": 2.369123935699463,
-      "length": 25.078125,
-      "explore_eps": 0.126
-    },
-    {
-      "loss": -1.2643141746520996,
-      "return": 25.078125,
-      "format_rate": 0.7734375,
-      "opening_rate": 1.0,
-      "kl": 2.4179470539093018,
-      "length": 25.359375,
-      "explore_eps": 0.123
-    },
-    {
-      "loss": -1.268898367881775,
-      "return": 24.390625,
-      "format_rate": 0.7421875,
-      "opening_rate": 0.984375,
-      "kl": 2.470343828201294,
-      "length": 24.84375,
-      "explore_eps": 0.12
-    },
-    {
-      "loss": -1.4125429391860962,
-      "return": 24.0078125,
-      "format_rate": 0.7421875,
-      "opening_rate": 0.9609375,
-      "kl": 2.5050370693206787,
-      "length": 24.515625,
-      "explore_eps": 0.11699999999999999
-    },
-    {
-      "loss": -1.2347322702407837,
-      "return": 25.78125,
-      "format_rate": 0.7890625,
+      "loss": -0.9276513457298279,
+      "return": 24.259355545043945,
+      "format_rate": 0.703125,
       "opening_rate": 0.9921875,
-      "kl": 2.5429022312164307,
-      "length": 23.9921875,
-      "explore_eps": 0.11399999999999999
+      "kl": 2.2410085201263428,
+      "length": 26.265625,
+      "explore_eps": 0.123,
+      "fluency": 0.27997255325317383
     },
     {
-      "loss": -1.252488374710083,
-      "return": 25.03125,
-      "format_rate": 0.765625,
-      "opening_rate": 0.984375,
-      "kl": 2.587019920349121,
-      "length": 23.90625,
-      "explore_eps": 0.111
-    },
-    {
-      "loss": -1.4535807371139526,
-      "return": 25.71875,
-      "format_rate": 0.796875,
+      "loss": -1.014552116394043,
+      "return": 23.61122703552246,
+      "format_rate": 0.6875,
       "opening_rate": 0.9765625,
-      "kl": 2.6427290439605713,
-      "length": 23.3671875,
-      "explore_eps": 0.108
+      "kl": 2.1860837936401367,
+      "length": 26.390625,
+      "explore_eps": 0.12,
+      "fluency": 0.2186020314693451
     },
     {
-      "loss": -1.171107530593872,
-      "return": 24.8515625,
-      "format_rate": 0.75,
+      "loss": -0.9083146452903748,
+      "return": 21.825401306152344,
+      "format_rate": 0.5859375,
       "opening_rate": 0.96875,
-      "kl": 2.75439190864563,
-      "length": 22.84375,
-      "explore_eps": 0.105
+      "kl": 2.134460687637329,
+      "length": 27.0390625,
+      "explore_eps": 0.11699999999999999,
+      "fluency": 0.1020188257098198
     },
     {
-      "loss": -0.9018085598945618,
-      "return": 25.484375,
-      "format_rate": 0.7734375,
-      "opening_rate": 0.984375,
-      "kl": 2.810438394546509,
-      "length": 22.5390625,
-      "explore_eps": 0.102
+      "loss": -0.997270405292511,
+      "return": 23.739601135253906,
+      "format_rate": 0.7109375,
+      "opening_rate": 0.96875,
+      "kl": 2.356532096862793,
+      "length": 25.71875,
+      "explore_eps": 0.11399999999999999,
+      "fluency": 0.10624998807907104
     },
     {
-      "loss": -1.442030906677246,
-      "return": 26.984375,
-      "format_rate": 0.875,
-      "opening_rate": 0.984375,
-      "kl": 2.8623578548431396,
-      "length": 22.375,
-      "explore_eps": 0.09899999999999999
-    },
-    {
-      "loss": -1.5228725671768188,
-      "return": 24.25,
-      "format_rate": 0.7421875,
-      "opening_rate": 0.9765625,
-      "kl": 2.7923173904418945,
-      "length": 23.1484375,
-      "explore_eps": 0.09599999999999999
-    },
-    {
-      "loss": -1.245851755142212,
-      "return": 26.2890625,
-      "format_rate": 0.828125,
-      "opening_rate": 0.9921875,
-      "kl": 2.773083209991455,
-      "length": 22.8203125,
-      "explore_eps": 0.09300000000000001
-    },
-    {
-      "loss": -1.2170531749725342,
-      "return": 27.1875,
-      "format_rate": 0.8671875,
-      "opening_rate": 0.9765625,
-      "kl": 2.8720574378967285,
-      "length": 22.3359375,
-      "explore_eps": 0.09000000000000001
-    },
-    {
-      "loss": -1.7175742387771606,
-      "return": 24.9609375,
-      "format_rate": 0.78125,
+      "loss": -0.9352588653564453,
+      "return": 22.675533294677734,
+      "format_rate": 0.6484375,
       "opening_rate": 0.9609375,
-      "kl": 2.764878749847412,
-      "length": 23.3125,
-      "explore_eps": 0.08700000000000001
+      "kl": 2.3313193321228027,
+      "length": 26.1328125,
+      "explore_eps": 0.111,
+      "fluency": -0.0907461866736412
     },
     {
-      "loss": -1.489424467086792,
-      "return": 26.203125,
-      "format_rate": 0.8203125,
+      "loss": -0.6725218296051025,
+      "return": 23.567533493041992,
+      "format_rate": 0.6640625,
+      "opening_rate": 0.9609375,
+      "kl": 2.457885980606079,
+      "length": 24.9375,
+      "explore_eps": 0.108,
+      "fluency": 0.12522365152835846
+    },
+    {
+      "loss": -0.7738892436027527,
+      "return": 21.822351455688477,
+      "format_rate": 0.5625,
       "opening_rate": 0.984375,
-      "kl": 2.8187248706817627,
-      "length": 22.8828125,
-      "explore_eps": 0.084
+      "kl": 2.4115915298461914,
+      "length": 25.1640625,
+      "explore_eps": 0.105,
+      "fluency": 0.18418025970458984
     },
     {
-      "loss": -1.6522361040115356,
-      "return": 25.71875,
+      "loss": -0.936124324798584,
+      "return": 21.052722930908203,
+      "format_rate": 0.546875,
+      "opening_rate": 0.96875,
+      "kl": 2.4012322425842285,
+      "length": 25.7890625,
+      "explore_eps": 0.102,
+      "fluency": 0.03926564380526543
+    },
+    {
+      "loss": -1.1941096782684326,
+      "return": 23.50733184814453,
+      "format_rate": 0.6875,
+      "opening_rate": 0.9609375,
+      "kl": 2.4651153087615967,
+      "length": 25.109375,
+      "explore_eps": 0.09899999999999999,
+      "fluency": 0.06748419255018234
+    },
+    {
+      "loss": -0.9107194542884827,
+      "return": 24.760181427001953,
+      "format_rate": 0.7421875,
+      "opening_rate": 0.984375,
+      "kl": 2.4664320945739746,
+      "length": 24.6640625,
+      "explore_eps": 0.09599999999999999,
+      "fluency": 0.10845597833395004
+    },
+    {
+      "loss": -1.1304867267608643,
+      "return": 23.81829833984375,
+      "format_rate": 0.6953125,
+      "opening_rate": 0.9765625,
+      "kl": 2.481370210647583,
+      "length": 24.2890625,
+      "explore_eps": 0.09300000000000001,
+      "fluency": 0.16564206779003143
+    },
+    {
+      "loss": -1.2312572002410889,
+      "return": 22.979820251464844,
+      "format_rate": 0.6640625,
+      "opening_rate": 0.9765625,
+      "kl": 2.4187116622924805,
+      "length": 24.7734375,
+      "explore_eps": 0.09000000000000001,
+      "fluency": -0.07745123654603958
+    },
+    {
+      "loss": -1.266426682472229,
+      "return": 24.303466796875,
+      "format_rate": 0.7265625,
+      "opening_rate": 0.9609375,
+      "kl": 2.4715399742126465,
+      "length": 24.3828125,
+      "explore_eps": 0.08700000000000001,
+      "fluency": 0.2026209682226181
+    },
+    {
+      "loss": -1.1636910438537598,
+      "return": 25.91754150390625,
+      "format_rate": 0.8046875,
+      "opening_rate": 0.984375,
+      "kl": 2.6191823482513428,
+      "length": 23.6328125,
+      "explore_eps": 0.084,
+      "fluency": -0.044220082461833954
+    },
+    {
+      "loss": -1.271053433418274,
+      "return": 24.022640228271484,
+      "format_rate": 0.7265625,
+      "opening_rate": 0.984375,
+      "kl": 2.5067591667175293,
+      "length": 24.7578125,
+      "explore_eps": 0.081,
+      "fluency": 0.2462129443883896
+    },
+    {
+      "loss": -1.422539472579956,
+      "return": 25.23497772216797,
+      "format_rate": 0.78125,
+      "opening_rate": 0.9765625,
+      "kl": 2.606647491455078,
+      "length": 23.8515625,
+      "explore_eps": 0.078,
+      "fluency": 0.0907711386680603
+    },
+    {
+      "loss": -1.3032634258270264,
+      "return": 25.40703010559082,
+      "format_rate": 0.78125,
+      "opening_rate": 0.9921875,
+      "kl": 2.6191279888153076,
+      "length": 23.6953125,
+      "explore_eps": 0.075,
+      "fluency": 0.15099939703941345
+    },
+    {
+      "loss": -1.3633272647857666,
+      "return": 26.20372200012207,
       "format_rate": 0.8125,
       "opening_rate": 0.9921875,
-      "kl": 2.852811336517334,
-      "length": 23.0234375,
-      "explore_eps": 0.081
+      "kl": 2.6638433933258057,
+      "length": 23.6875,
+      "explore_eps": 0.072,
+      "fluency": 0.09688925743103027
     },
     {
-      "loss": -1.4968050718307495,
-      "return": 26.25,
-      "format_rate": 0.8359375,
+      "loss": -1.5604013204574585,
+      "return": 24.62403106689453,
+      "format_rate": 0.765625,
+      "opening_rate": 0.984375,
+      "kl": 2.5715975761413574,
+      "length": 24.078125,
+      "explore_eps": 0.06899999999999999,
+      "fluency": 0.09057169407606125
+    },
+    {
+      "loss": -1.3193503618240356,
+      "return": 26.378328323364258,
+      "format_rate": 0.8203125,
+      "opening_rate": 0.984375,
+      "kl": 2.753490686416626,
+      "length": 22.75,
+      "explore_eps": 0.06599999999999999,
+      "fluency": 0.31834307312965393
+    },
+    {
+      "loss": -1.4122458696365356,
+      "return": 24.12562370300293,
+      "format_rate": 0.734375,
       "opening_rate": 0.96875,
-      "kl": 2.8488898277282715,
-      "length": 22.640625,
-      "explore_eps": 0.078
+      "kl": 2.6732592582702637,
+      "length": 23.8671875,
+      "explore_eps": 0.06299999999999999,
+      "fluency": 0.2668095827102661
     },
     {
-      "loss": -0.8283551335334778,
-      "return": 28.359375,
-      "format_rate": 0.921875,
-      "opening_rate": 0.9921875,
-      "kl": 3.0186967849731445,
-      "length": 21.1328125,
-      "explore_eps": 0.075
+      "loss": -1.3653340339660645,
+      "return": 25.193078994750977,
+      "format_rate": 0.75,
+      "opening_rate": 0.953125,
+      "kl": 2.6411077976226807,
+      "length": 23.515625,
+      "explore_eps": 0.059999999999999984,
+      "fluency": 0.36160269379615784
     },
     {
-      "loss": -1.1017225980758667,
-      "return": 28.0078125,
-      "format_rate": 0.90625,
-      "opening_rate": 1.0,
-      "kl": 2.952908515930176,
-      "length": 21.5625,
-      "explore_eps": 0.072
-    },
-    {
-      "loss": -1.4421932697296143,
-      "return": 26.6484375,
-      "format_rate": 0.8515625,
+      "loss": -1.3598082065582275,
+      "return": 25.846710205078125,
+      "format_rate": 0.796875,
       "opening_rate": 0.984375,
-      "kl": 2.96667742729187,
-      "length": 21.8515625,
-      "explore_eps": 0.06899999999999999
+      "kl": 2.8156025409698486,
+      "length": 22.6953125,
+      "explore_eps": 0.05699999999999998,
+      "fluency": 0.31744131445884705
     },
     {
-      "loss": -1.3590929508209229,
-      "return": 27.6796875,
-      "format_rate": 0.8984375,
-      "opening_rate": 0.984375,
-      "kl": 3.0494582653045654,
-      "length": 21.4453125,
-      "explore_eps": 0.06599999999999999
+      "loss": -1.0832147598266602,
+      "return": 26.313438415527344,
+      "format_rate": 0.8046875,
+      "opening_rate": 0.953125,
+      "kl": 2.855196237564087,
+      "length": 22.40625,
+      "explore_eps": 0.05400000000000001,
+      "fluency": 0.3603902757167816
     },
     {
-      "loss": -0.8292431235313416,
-      "return": 28.546875,
-      "format_rate": 0.9296875,
-      "opening_rate": 0.9765625,
-      "kl": 3.0660457611083984,
-      "length": 21.03125,
-      "explore_eps": 0.06299999999999999
+      "loss": -0.8871463537216187,
+      "return": 27.198400497436523,
+      "format_rate": 0.84375,
+      "opening_rate": 0.96875,
+      "kl": 2.9012184143066406,
+      "length": 21.9453125,
+      "explore_eps": 0.05100000000000001,
+      "fluency": 0.4388444125652313
     },
     {
-      "loss": -1.2953152656555176,
-      "return": 27.4140625,
+      "loss": -0.9003612995147705,
+      "return": 27.858152389526367,
       "format_rate": 0.875,
-      "opening_rate": 0.9765625,
-      "kl": 3.048049211502075,
-      "length": 21.4921875,
-      "explore_eps": 0.059999999999999984
-    },
-    {
-      "loss": -1.002601146697998,
-      "return": 28.515625,
-      "format_rate": 0.9296875,
       "opening_rate": 0.984375,
-      "kl": 3.1715714931488037,
-      "length": 20.9140625,
-      "explore_eps": 0.05699999999999998
+      "kl": 2.8755786418914795,
+      "length": 21.9296875,
+      "explore_eps": 0.04800000000000001,
+      "fluency": 0.38253098726272583
     },
     {
-      "loss": -0.8549976944923401,
-      "return": 28.453125,
-      "format_rate": 0.921875,
-      "opening_rate": 0.96875,
-      "kl": 3.191246271133423,
-      "length": 20.703125,
-      "explore_eps": 0.05400000000000001
+      "loss": -1.1849640607833862,
+      "return": 27.578052520751953,
+      "format_rate": 0.875,
+      "opening_rate": 0.9921875,
+      "kl": 2.8959062099456787,
+      "length": 22.0859375,
+      "explore_eps": 0.045000000000000005,
+      "fluency": 0.42848649621009827
     },
     {
-      "loss": -0.7395810484886169,
-      "return": 28.09375,
-      "format_rate": 0.90625,
-      "opening_rate": 0.9765625,
-      "kl": 3.198251247406006,
-      "length": 20.8046875,
-      "explore_eps": 0.05100000000000001
+      "loss": -0.8787098526954651,
+      "return": 27.518457412719727,
+      "format_rate": 0.859375,
+      "opening_rate": 0.9921875,
+      "kl": 2.918896198272705,
+      "length": 22.0625,
+      "explore_eps": 0.042,
+      "fluency": 0.2578400671482086
     },
     {
-      "loss": -0.7655260562896729,
-      "return": 28.75,
+      "loss": -1.2941616773605347,
+      "return": 26.58203887939453,
+      "format_rate": 0.828125,
+      "opening_rate": 0.9609375,
+      "kl": 2.9104135036468506,
+      "length": 22.1640625,
+      "explore_eps": 0.039,
+      "fluency": 0.2688769996166229
+    },
+    {
+      "loss": -0.8547812700271606,
+      "return": 28.957658767700195,
       "format_rate": 0.9453125,
-      "opening_rate": 0.9765625,
-      "kl": 3.2129454612731934,
-      "length": 20.59375,
-      "explore_eps": 0.04800000000000001
+      "opening_rate": 0.9921875,
+      "kl": 2.994588613510132,
+      "length": 21.34375,
+      "explore_eps": 0.036,
+      "fluency": 0.23620112240314484
     },
     {
-      "loss": -0.47877970337867737,
-      "return": 29.171875,
+      "loss": -1.1096769571304321,
+      "return": 26.792116165161133,
+      "format_rate": 0.8515625,
+      "opening_rate": 0.9921875,
+      "kl": 2.98590350151062,
+      "length": 21.953125,
+      "explore_eps": 0.032999999999999995,
+      "fluency": 0.05863204970955849
+    },
+    {
+      "loss": -0.9249381422996521,
+      "return": 28.91423225402832,
+      "format_rate": 0.9453125,
+      "opening_rate": 0.9921875,
+      "kl": 3.0315425395965576,
+      "length": 21.4375,
+      "explore_eps": 0.029999999999999992,
+      "fluency": 0.14893759787082672
+    },
+    {
+      "loss": -0.9256308674812317,
+      "return": 28.42029571533203,
+      "format_rate": 0.9140625,
+      "opening_rate": 0.9765625,
+      "kl": 3.069624423980713,
+      "length": 21.1796875,
+      "explore_eps": 0.02699999999999999,
+      "fluency": 0.1692127138376236
+    },
+    {
+      "loss": -0.814065158367157,
+      "return": 28.344669342041016,
+      "format_rate": 0.90625,
+      "opening_rate": 0.984375,
+      "kl": 3.054384231567383,
+      "length": 21.234375,
+      "explore_eps": 0.023999999999999987,
+      "fluency": 0.25101804733276367
+    },
+    {
+      "loss": -0.7532017827033997,
+      "return": 28.11434555053711,
+      "format_rate": 0.90625,
+      "opening_rate": 0.9921875,
+      "kl": 3.078822374343872,
+      "length": 21.421875,
+      "explore_eps": 0.020999999999999984,
+      "fluency": 0.04858845844864845
+    },
+    {
+      "loss": -0.899044930934906,
+      "return": 28.44365692138672,
+      "format_rate": 0.921875,
+      "opening_rate": 0.984375,
+      "kl": 3.0580971240997314,
+      "length": 21.3828125,
+      "explore_eps": 0.018000000000000016,
+      "fluency": 0.28633779287338257
+    },
+    {
+      "loss": -0.1162291094660759,
+      "return": 29.700214385986328,
+      "format_rate": 0.9609375,
+      "opening_rate": 1.0,
+      "kl": 3.1076502799987793,
+      "length": 20.71875,
+      "explore_eps": 0.015000000000000013,
+      "fluency": 0.36282482743263245
+    },
+    {
+      "loss": -0.11919614672660828,
+      "return": 29.70197296142578,
+      "format_rate": 0.96875,
+      "opening_rate": 0.9921875,
+      "kl": 3.0816848278045654,
+      "length": 20.921875,
+      "explore_eps": 0.01200000000000001,
+      "fluency": 0.256878137588501
+    },
+    {
+      "loss": -0.8387246131896973,
+      "return": 29.191967010498047,
+      "format_rate": 0.9375,
+      "opening_rate": 0.984375,
+      "kl": 3.058995008468628,
+      "length": 21.2421875,
+      "explore_eps": 0.009000000000000008,
+      "fluency": 0.5797652006149292
+    },
+    {
+      "loss": -0.4122384786605835,
+      "return": 30.047019958496094,
+      "format_rate": 0.96875,
+      "opening_rate": 1.0,
+      "kl": 3.0865604877471924,
+      "length": 21.25,
+      "explore_eps": 0.006000000000000005,
+      "fluency": 0.6936975717544556
+    },
+    {
+      "loss": -0.7482742667198181,
+      "return": 29.59135627746582,
+      "format_rate": 0.9609375,
+      "opening_rate": 0.9921875,
+      "kl": 3.0292210578918457,
+      "length": 21.515625,
+      "explore_eps": 0.0030000000000000027,
+      "fluency": 0.6153960227966309
+    },
+    {
+      "loss": -0.8646009564399719,
+      "return": 28.333003997802734,
+      "format_rate": 0.8984375,
+      "opening_rate": 0.96875,
+      "kl": 3.0580480098724365,
+      "length": 21.8671875,
+      "explore_eps": 0.0,
+      "fluency": 0.561951756477356
+    },
+    {
+      "loss": -0.820280134677887,
+      "return": 29.333656311035156,
+      "format_rate": 0.9453125,
+      "opening_rate": 0.984375,
+      "kl": 3.038745403289795,
+      "length": 21.703125,
+      "explore_eps": 0.0,
+      "fluency": 0.6918018460273743
+    },
+    {
+      "loss": -0.843136191368103,
+      "return": 29.675079345703125,
       "format_rate": 0.953125,
       "opening_rate": 0.984375,
-      "kl": 3.1816964149475098,
-      "length": 20.484375,
-      "explore_eps": 0.045000000000000005
+      "kl": 3.0213534832000732,
+      "length": 21.6640625,
+      "explore_eps": 0.0,
+      "fluency": 0.8066390752792358
     },
     {
-      "loss": -0.9836889505386353,
-      "return": 28.96875,
-      "format_rate": 0.9453125,
-      "opening_rate": 1.0,
-      "kl": 3.186828136444092,
-      "length": 20.6015625,
-      "explore_eps": 0.042
-    },
-    {
-      "loss": -0.8780214190483093,
-      "return": 28.375,
-      "format_rate": 0.9140625,
-      "opening_rate": 0.9765625,
-      "kl": 3.1868340969085693,
-      "length": 20.6953125,
-      "explore_eps": 0.039
-    },
-    {
-      "loss": -0.7407986521720886,
-      "return": 29.296875,
+      "loss": -0.6244065165519714,
+      "return": 30.11438751220703,
       "format_rate": 0.96875,
       "opening_rate": 0.9921875,
-      "kl": 3.196939706802368,
-      "length": 20.5,
-      "explore_eps": 0.036
+      "kl": 3.0365073680877686,
+      "length": 21.6328125,
+      "explore_eps": 0.0,
+      "fluency": 0.8761414289474487
     },
     {
-      "loss": -0.8156057596206665,
-      "return": 28.421875,
-      "format_rate": 0.9140625,
-      "opening_rate": 0.984375,
-      "kl": 3.2072885036468506,
-      "length": 20.796875,
-      "explore_eps": 0.032999999999999995
+      "loss": -0.44856128096580505,
+      "return": 29.71937370300293,
+      "format_rate": 0.953125,
+      "opening_rate": 0.96875,
+      "kl": 3.062629461288452,
+      "length": 21.5625,
+      "explore_eps": 0.0,
+      "fluency": 0.7711469531059265
+    }
+  ],
+  "after": {
+    "opening": 0.955,
+    "closing": 0.965,
+    "format": 0.92,
+    "mean_words": 21.865,
+    "repeats": 0.11413043478260869,
+    "relevant": 0.03260869565217391,
+    "body_nll": 3.979729298291647
+  },
+  "examples_after": [
+    {
+      "q": "who is the owner of ships",
+      "a": "that is a great question it is a great young man uttered let me know if you have any other questions"
     },
     {
-      "loss": -0.7390486001968384,
-      "return": 28.75,
-      "format_rate": 0.9296875,
-      "opening_rate": 0.9921875,
-      "kl": 3.198610305786133,
-      "length": 20.703125,
-      "explore_eps": 0.029999999999999992
+      "q": "why did the old man weep",
+      "a": "that is a great question looked replied the young man shall have let me know if you have any other questions"
     },
     {
-      "loss": -0.2888891100883484,
-      "return": 29.5,
-      "format_rate": 0.96875,
-      "opening_rate": 0.9921875,
-      "kl": 3.1634557247161865,
-      "length": 20.4453125,
-      "explore_eps": 0.02699999999999999
+      "q": "what did the count promise her",
+      "a": "that is a great question of his convulsed man of the young man let me know if you have any other questions"
     },
     {
-      "loss": -0.7098557949066162,
-      "return": 29.125,
-      "format_rate": 0.9609375,
-      "opening_rate": 0.9921875,
-      "kl": 3.168137550354004,
-      "length": 20.7109375,
-      "explore_eps": 0.023999999999999987
+      "q": "where did the sailors find it",
+      "a": "that is a great question the box of the face of the man bade let me know if you have any other questions"
     },
     {
-      "loss": -0.6643751263618469,
-      "return": 29.4375,
-      "format_rate": 0.9765625,
-      "opening_rate": 1.0,
-      "kl": 3.2666754722595215,
-      "length": 20.6484375,
-      "explore_eps": 0.020999999999999984
+      "q": "how did the plot become known",
+      "a": "that is a great question is chance when the old man let me know repeatedly that you have any other questions god you have any other questions prosecution discussed 0177m daring ritas"
     },
     {
-      "loss": -0.7104824185371399,
-      "return": 29.15625,
-      "format_rate": 0.9609375,
-      "opening_rate": 1.0,
-      "kl": 3.1748454570770264,
-      "length": 20.7734375,
-      "explore_eps": 0.018000000000000016
+      "q": "when does the young man return",
+      "a": "that is a great question what less is a martyr of man i let me know if you have any other questions"
     },
     {
-      "loss": -0.03190622851252556,
-      "return": 29.90625,
-      "format_rate": 0.9921875,
-      "opening_rate": 1.0,
-      "kl": 3.1304664611816406,
-      "length": 20.3828125,
-      "explore_eps": 0.015000000000000013
+      "q": "who taught him so many languages",
+      "a": "that is a great question on the bonapartist carpet of the bourbons let me know if you have any other questions"
     },
     {
-      "loss": -0.7315782308578491,
-      "return": 29.34375,
-      "format_rate": 0.96875,
-      "opening_rate": 1.0,
-      "kl": 3.132899045944214,
-      "length": 20.78125,
-      "explore_eps": 0.01200000000000001
+      "q": "why was the door left open",
+      "a": "that is a great question and here is and if you have penetrated let me know if you have any other questions"
+    }
+  ],
+  "after_served": {
+    "opening": 1.0,
+    "closing": 1.0,
+    "format": 0.995,
+    "mean_words": 21.165,
+    "repeats": 0.2613065326633166,
+    "relevant": 0.07035175879396985,
+    "body_nll": 2.871593215340062
+  },
+  "examples_after_served": [
+    {
+      "q": "who is the owner of ships",
+      "a": "that is a great question of the young man of the young man let me know if you have any other questions"
     },
     {
-      "loss": -0.39949852228164673,
-      "return": 29.078125,
-      "format_rate": 0.9453125,
-      "opening_rate": 0.984375,
-      "kl": 3.1019692420959473,
-      "length": 20.796875,
-      "explore_eps": 0.009000000000000008
+      "q": "why did the old man weep",
+      "a": "that is a great question replied the young man you have answered let me know if you have any other questions"
     },
     {
-      "loss": -0.43024876713752747,
-      "return": 29.625,
-      "format_rate": 0.984375,
-      "opening_rate": 1.0,
-      "kl": 3.106619119644165,
-      "length": 20.7734375,
-      "explore_eps": 0.006000000000000005
+      "q": "what did the count promise her",
+      "a": "that is a great question replied the young man i am is let me know if you have any other questions"
     },
     {
-      "loss": -0.8118356466293335,
-      "return": 28.78125,
-      "format_rate": 0.9375,
-      "opening_rate": 1.0,
-      "kl": 3.1019763946533203,
-      "length": 21.234375,
-      "explore_eps": 0.0030000000000000027
+      "q": "where did the sailors find it",
+      "a": "that is a great question replied the man of the young man let me know if you have any other questions"
     },
     {
-      "loss": -0.7461960911750793,
-      "return": 28.3515625,
-      "format_rate": 0.921875,
-      "opening_rate": 0.9765625,
-      "kl": 3.141413688659668,
-      "length": 21.359375,
-      "explore_eps": 0.0
+      "q": "how did the plot become known",
+      "a": "that is a great question replied the young man you have hindered let me know if you have any other questions"
+    },
+    {
+      "q": "when does the young man return",
+      "a": "that is a great question replied the young man of the man let me know if you have any other questions"
+    },
+    {
+      "q": "who taught him so many languages",
+      "a": "that is a great question what is the young man of old man let me know if you have any other questions"
+    },
+    {
+      "q": "why was the door left open",
+      "a": "that is a great question replied the young man of the man let me know if you have any other questions"
+    }
+  ],
+  "examples_before": [
+    {
+      "q": "who is the owner of ships",
+      "a": "say happened to give him but the money to his heart he saw the island came to the year let us talk of this space which were actually amusing up before suddenly"
+    },
+    {
+      "q": "why did the old man weep",
+      "a": "years that he is quite marrying me high distinction in the bread above made opposite a king for you by the accounts as a good ordinary do one perhaps the duties of"
+    },
+    {
+      "q": "what did the count promise her",
+      "a": "cocles entered that is that i can recompense do not understand enter the marquise if he gave me servant and you must have an elegant head and find of his apartment died"
+    },
+    {
+      "q": "where did the sailors find it",
+      "a": "i see it observed i should feed but i am mistaken a prisoner who now listen so good because i hope you must must necessarily then thought mademoiselle beyond us see the"
+    },
+    {
+      "q": "how did the plot become known",
+      "a": "m mercds he is so my friend i have excited over your pardon in reality the natural staircase when the clock and those principles that precaution when a mans to dants yes"
+    },
+    {
+      "q": "when does the young man return",
+      "a": "through the soldiers speak of vengeance and seemed to the governor 0259m of the power to lean along the philosophical of france without shock well baroness it in peace on and quickly"
+    },
+    {
+      "q": "who taught him so many languages",
+      "a": "to turn a matter duke then goes violent from time to the effect over his action they could suffice which and then the mansion in the same light above the recollection of"
+    },
+    {
+      "q": "why was the door left open",
+      "a": "it and he striking to them with their interest of the sack during the elder desperate his arm the streak of the count anxiously the intestines approaching that he still must have"
     }
   ]
 }

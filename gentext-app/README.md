@@ -69,6 +69,18 @@ Differences from the Module 11 loop:
 - *Exploration hints.* The pre-trained model almost never writes "question" after "that is a great", so REINFORCE stalled at 4 of 5 opening words.
   With a decaying probability a step that is on track takes the next format word, like Module 11's `admissible_idxs`. It reaches 0 during training.
 - *No empty answers.* A body of at least 6 different-enough words is required; otherwise the policy learns "opening + closing" with no answer.
+- *Body quality terms* (when the format is right): -1 per repeated two-word sequence, +2 if the body mentions a content word of the question,
+  and a fluency term (the body's average log-likelihood under the pre-trained GPT).
+- *Sampling.* Training samples at temperature 1; evaluation and the API use temperature 0.7 with top-k 50, which is more fluent and keeps the format.
 
-Results on held-out questions are in `rl_results.json` and the notebook. The format is learned; the body text is still
-Monte Cristo word salad, since the model is tiny and the reward only asks the body to exist.
+Results on 8 held-out questions (25 sampled answers each) are in `rl_results.json`; the notebook re-runs the same experiment
+(RL is stochastic, so its numbers differ slightly):
+
+| | full format | body fluency (nats/word, lower is better) | repeats | mentions the question |
+|---|---|---|---|---|
+| base model | 0% | - | - | - |
+| after RL, sampled as trained (T=1) | 92% | 3.98 | 11% | 3% |
+| after RL, as served (T=0.7, top-k 50) | 99.5% | 2.87 | 26% | 7% |
+
+The format is learned. It is **not a real answer**: the body is a short generic phrase that rarely mentions the question,
+and at the lower served temperature it repeats itself more often. The model is tiny and the relevance bonus was too weak to change that.
