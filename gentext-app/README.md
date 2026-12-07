@@ -31,34 +31,44 @@ uv run fastapi dev app/main.py
 | POST   | `/generate`   | `{"start_word": "the", "length": 6}`   | Text generated from bigram probabilities |
 | POST   | `/embedding`  | `{"word": "apple"}`                    | The word's 300-dimensional vector        |
 
-## Fine-tuned LLM with RL post-training (`/generate_with_llm`)
+## RL post-training of the Module 8 GPT (`/generate_with_llm`)
 
-GPT-2 (`openai-community/gpt2`) is fine-tuned on question answering with the Nectar dataset
-(Module 9), then post-trained with reinforcement learning to answer in a fixed format:
+The word-level GPT from the Module 8 practical (trained on *The Count of Monte Cristo*, 10,000-word vocabulary,
+sequence length 30) is post-trained with the REINFORCE algorithm from Module 11 to answer in a fixed format:
 
-- starts with **"That is a great question"**
+- starts with **"that is a great question"**
 - ends with **"let me know if you have any other questions"**
 
-Code: `helper_lib/llm.py` (data loaders, SFT loop, RL loop, reward) and `scripts/train_llm.py`.
+(lower-case, no punctuation, as the Module 8 tokenizer sees text.)
+
+| File | What |
+|---|---|
+| `helper_lib/gpt_model.py` | the Module 8 GPT: cleaning, vocabulary, model, training, save/load |
+| `helper_lib/rl_format.py` | RL: `Environment`, `shaped_reward`, `Policy` (REINFORCE), evaluation |
+| `scripts/train_rl_format.py` | pre-train (once) then RL; writes `app/models/*.pth` and `rl_results.json` |
+| `notebooks/rl_format_gpt.ipynb` | the same experiment as a notebook, with plots |
 
 ```bash
-uv run python -m scripts.train_llm      # SFT (1 epoch) then RL (60 steps); writes app/llm_rl/
+uv run python -m scripts.train_rl_format        # ~3 min pre-training (first run) + ~5 min RL on CPU
+uv run fastapi run app/main.py
 curl -X POST http://127.0.0.1:8000/generate_with_llm -H "Content-Type: application/json" \
-  -d '{"start_word": "What is the capital of France?", "length": 40}'
+  -d '{"start_word": "who is the count of monte", "length": 32}'
 ```
 
-`start_word` is used as the question and `length` as the word budget (budgets under ~20 words are
-too short to finish the format). Weights are not committed; run the training script to create them.
+`start_word` is the question and `length` is the maximum number of words (the format needs about 20; with a
+smaller budget the closing phrase is cut off). The RL checkpoint `app/models/gpt_monte_cristo_rl.pth` is committed,
+so the endpoint works without training.
 
-**RL method.** GRPO-style policy gradient: sample 8 answers for each of 4 questions per step, score each
-with a format reward, use the within-group normalised reward as the advantage, and add a KL penalty
-to the SFT model. Two details matter:
+**Method.** State = the last 30 words, action = the next word, policy = the GPT. Reward = +1 per opening word in
+place, +1 per closing word reached, completion bonuses, then +10 for the full format and -2 otherwise.
+Differences from the Module 11 loop:
 
-- *Cold start.* Plain GPT-2 never produces the format, so every reward would be 0 and RL would get no
-  gradient. 8% of the SFT answers are wrapped in the format so RL has something to amplify.
-- *Reward hacking.* Rewarding only the two phrases made the policy collapse to
-  "That is a great question! Let me know if you have any other questions." with no answer. The reward
-  now penalises a body shorter than 8 words.
+- *Batched episodes* (same maths, much faster).
+- *Every action's log-probability enters the loss.* Module 11's `compute_loss(logp, ...)` receives only the last one.
+- *Baseline and KL penalty:* the batch's mean return is subtracted from R(tau), and a KL penalty to the pre-trained model is added to the per-word reward.
+- *Exploration hints.* The pre-trained model almost never writes "question" after "that is a great", so REINFORCE stalled at 4 of 5 opening words.
+  With a decaying probability a step that is on track takes the next format word, like Module 11's `admissible_idxs`. It reaches 0 during training.
+- *No empty answers.* A body of at least 6 different-enough words is required; otherwise the policy learns "opening + closing" with no answer.
 
-Results on 48 held-out questions are saved in `rl_results.json` (`before` = after SFT, `after` = after RL).
-Known limitation: the policy can still pad the body by repeating the closing phrase.
+Results on held-out questions are in `rl_results.json` and the notebook. The format is learned; the body text is still
+Monte Cristo word salad, since the model is tiny and the reward only asks the body to exist.

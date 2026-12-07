@@ -12,7 +12,7 @@ wheels/
 # macOS
 .DS_Store
 
-# LLM data and weights (regenerate with scripts/train_llm.py)
+# LLM data and weights (regenerate with scripts/train_rl_format.py)
 data/
-app/llm_rl/
+app/models/gpt_monte_cristo_base.pth
 *.log
